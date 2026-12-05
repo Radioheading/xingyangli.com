@@ -213,8 +213,3 @@ section {
         #footer .copyright li a {
           color: inherit;
         }
-/* All Publications: compact text list */
-#all-publications h4 { margin: 14px 0 6px; }
-ul.pub-list { padding-left: 18px; }
-ul.pub-list li { margin-bottom: 10px; font-size: 14px; line-height: 1.5; }
-ul.pub-list span.title { font-weight: bold; color: #222; }

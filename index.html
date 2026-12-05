@@ -248,7 +248,10 @@
 			
             <!-- Research -->
             <section  id="research">
-	            <h2>Selected Publications</h2>
+	            <h2><span id="pubs-heading">Selected Publications</span>
+                    <span id="pubs-toggle" style="cursor: pointer; font-size: 14px; color: #0055AA; margin-left: 10px;">[Show All]</span>
+                    <span style="float:right; font-size: 14px;"><a href="https://scholar.google.com/citations?user=BbEZr2gAAAAJ&hl=en">[Google Scholar]</a></span>
+                </h2>
                 <p><i>* indicates equal contribution</i></p>
 
                 <br>  <!--some padding-->
@@ -257,7 +260,7 @@
                 <section class="pub">
                     <table width="100%" align="center" border="0">
                         <tr>
-                            <td width="34%" valign="top">
+                            <td width="34%" valign="middle">
                                 <a href="https://mit-han-lab.github.io/qda-blog/" class="image"><img src="images/qda-design-loop.png" width="93%" alt="QDA design loop"></a>
                             </td>
                             <td width="66%" align="center">
@@ -284,8 +287,8 @@
                 <section class="pub">
                     <table width="100%" align="center" border="0">
                         <tr>
-                            <td width="34%" valign="top">
-                                <a href="https://arxiv.org/abs/2609.15810" class="image"><img src="images/vc-attention-overview.png" width="93%" alt="VC-Attention overview"></a>
+                            <td width="34%" valign="middle">
+                                <a href="https://arxiv.org/abs/2609.15810" class="image"><img src="images/vc-attention-method.png" width="93%" alt="VC-Attention overview"></a>
                             </td>
                             <td width="66%" align="center">
                                 <div class="title">VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention</div>
@@ -321,7 +324,7 @@
                 <section class="pub">
                     <table width="100%" align="center" border="0">
                         <tr>
-                            <td width="34%" valign="top">
+                            <td width="34%" valign="middle">
                                 <a href="https://arxiv.org/abs/2607.05711" class="image"><img src="images/fourtune-fig1.png" width="93%" alt="FourTune Figure 1"></a>
                             </td>
                             <td width="66%" align="center">
@@ -351,11 +354,85 @@
 
 
 
+                <!-- Quant VideoGen -->
+                <section class="pub pub-extra" style="display: none;">
+                    <table width="100%" align="center" border="0">
+                        <tr>
+                            <td width="34%" valign="middle">
+                                <a href="https://arxiv.org/abs/2602.02958" class="image"><img src="images/quant-videogen-fig4.png" width="93%" alt="Quant VideoGen Figure 4"></a>
+                            </td>
+                            <td width="66%" align="center">
+                                <div class="title">Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization</div>
+                                <div class="authors">
+                                  <span class="author">Haocheng Xi*</span>,
+                                  <span class="author">Shuo Yang*</span>,
+                                  <span class="author">Yilong Zhao</span>,
+                                  <span class="author">Muyang Li</span>,
+                                  <span class="author">Han Cai</span>,
+                                  <span class="me">Xingyang Li</span>,
+                                  <span class="author">Yujun Lin</span>,
+                                  <span class="author">Zhuoyang Zhang</span>,
+                                  <span class="author">Jintao Zhang</span>,
+                                  <span class="author">Xiuyu Li</span>,
+                                  <span class="author">Zhiying Xu</span>,
+                                  <span class="author">Jun Wu</span>,
+                                  <span class="author">Chenfeng Xu</span>,
+                                  <span class="author">Ion Stoica</span>,
+                                  <span class="author">Song Han</span>,
+                                  <span class="author">Kurt Keutzer</span>
+                                </div>
+                                <div>
+                                    <span class="tag"><b>ICML 2026</b></span> /
+                                    <span class="tag"><a href="https://arxiv.org/abs/2602.02958">arXiv</a></span> /
+                                    <span class="tag"><a href="https://svg-project.github.io/qvg">Website</a></span> /
+                                    <span class="tag"><a href="https://github.com/svg-project/Quant-VideoGen">Code</a></span>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+
+                <!-- DeltaQuant -->
+                <section class="pub pub-extra" style="display: none;">
+                    <table width="100%" align="center" border="0">
+                        <tr>
+                            <td width="34%" valign="middle">
+                                <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.pdf" class="image"><img src="images/deltaquant-fig1.png" width="93%" alt="DeltaQuant Figure 1"></a>
+                            </td>
+                            <td width="66%" align="center">
+                                <div class="title">DeltaQuant: 4-bit Video Diffusion Models with Spatiotemporal Delta Smoothing</div>
+                                <div class="authors">
+                                  <span class="me">Xingyang Li</span>,
+                                  <span class="author">Samuel Tesfai</span>,
+                                  <span class="author">Zhekai Zhang</span>,
+                                  <span class="author">Haocheng Xi</span>,
+                                  <span class="author">Shuo Yang</span>,
+                                  <span class="author">Lvmin Zhang</span>,
+                                  <span class="author">Yufei Sun</span>,
+                                  <span class="author">Kelly Peng</span>,
+                                  <span class="author">Maneesh Agrawala</span>,
+                                  <span class="author">Ion Stoica</span>,
+                                  <span class="author">Kurt Keutzer</span>,
+                                  <span class="author">Jun-Yan Zhu</span>,
+                                  <span class="author">Song Han</span>,
+                                  <span class="author">Yujun Lin</span>,
+                                  <span class="author">Muyang Li</span>
+                                </div>
+                                <div>
+                                    <span class="tag"><b>CVPR 2026</b></span> /
+                                    <span class="tag"><a href="https://cvpr.thecvf.com/virtual/2026/poster/36475">CVPR page</a></span> /
+                                    <span class="tag"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.pdf">Paper</a></span>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+
                 <!-- Radial Attention -->
                 <section class="pub">
                     <table width="100%" align="center" border="0">
                         <tr>
-                            <td width="34%" valign="top">
+                            <td width="34%" valign="middle">
                                 <a href="https://hanlab.mit.edu/projects/radial-attention" class="image"><img src="images/radial-attention.jpg" width="93%" alt="Radial Attention"></a>
                             </td>
                             <td width="66%" align="center">
@@ -379,7 +456,7 @@
                                 <div>
                                     <span class="tag"><b>NeurIPS 2025</b></span> /
                                     <span class="tag"><a href="https://arxiv.org/abs/2506.19852">arXiv</a></span> /
-                                    <span class="tag"><a href="https://github.com/mit-han-lab/radial-attention">Code</a> <span style="color: red;">(500+ stars)</span></span> /
+                                    <span class="tag"><a href="https://github.com/mit-han-lab/radial-attention">Code</a> <span style="color: red;">(600+ stars)</span></span> /
                                     <span class="tag"><a href="https://hanlab.mit.edu/projects/radial-attention">Website</a></span> /
                                     <span class="tag"><a href="https://hanlab.mit.edu/blog/radial-attention">Blog</a></span>
                                 </div>
@@ -390,11 +467,68 @@
 
 
 
+                <!-- nebula -->
+                <section class="pub pub-extra" style="display: none;">
+                    <table width="100%" align="center" border="0">
+                        <tr>
+                            <td width="34%" valign="middle">
+                                <img src="images/nebula.png" width="93%" alt="Nebula">
+                            </td>
+                            <td width="66%" align="center">
+                                <div class="title">Nebula: Enable City-Scale 3D Gaussian Splatting in Virtual Reality via Collaborative Rendering and Accelerated Stereo Rasterization</div>
+                                <div class="authors">
+                                  <span class="author">He Zhu</span>,
+                                  <span class="author">Zheng Liu</span>,
+                                  <span class="me">Xingyang Li</span>,
+                                  <span class="author">Anbang Wu</span>,
+                                  <span class="author">Jieru Zhao</span>,
+                                  <span class="author">Fangxin Liu</span>,
+                                  <span class="author">Yiming Gan</span>,
+                                  <span class="author">Jingwen Leng</span>,
+                                  <span class="author">Yu Feng</span>
+                                </div>
+                                <div>
+                                    <span class="tag"><b>ASPLOS 2026 (<span style="color: red;">Oral Presentation</span>)</b></span> /
+                                    <span class="tag"><a href="https://arxiv.org/abs/2512.20495">arXiv</a></span>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+
+                <!-- SLTarch -->
+                <section class="pub pub-extra" style="display: none;">
+                    <table width="100%" align="center" border="0">
+                        <tr>
+                            <td width="34%" valign="middle">
+                                <a href="https://arxiv.org/abs/2507.21499" class="image"><img src="images/SLTarch_combined.png" width="93%" alt="SLTarch"></a>
+                            </td>
+                            <td width="66%" align="center">
+                                <div class="title">SLTarch: Towards Scalable Point-Based Neural Rendering by Taming Workload Imbalance and Memory Irregularity</div>
+                                <div class="authors">
+                                  <span class="me">Xingyang Li*</span>,
+                                  <span class="author">Jie Jiang*</span>,
+                                  <span class="author">Yu Feng</span>,
+                                  <span class="author">Yiming Gan</span>,
+                                  <span class="author">Jieru Zhao</span>,
+                                  <span class="author">Zihan Liu</span>,
+                                  <span class="author">Jingwen Leng</span>,
+                                  <span class="author">Minyi Guo</span>
+                                </div>
+                                <div>
+                                    <span class="tag"><b>ICCAD 2025 (<span style="color: red;">Oral Presentation</span>)</b></span> /
+                                    <span class="tag"><a href="https://arxiv.org/abs/2507.21499">arXiv</a></span>
+                                </div>
+                            </td>
+                        </tr>
+                    </table>
+                </section>
+
                 <!-- DAC Paper -->
                 <section class="pub">
                     <table width="100%" align="center" border="0">
                         <tr>
-                            <td width="34%" valign="top">
+                            <td width="34%" valign="middle">
                                 <a href="https://dai.sjtu.edu.cn/my_file/pdf/64e0dc2d-66d6-46b6-9ea1-99c90e1cf293.pdf" class="image"><img src="images/harness.png" width="93%" alt="Harnessing Conventional Video Processing"></a>
                             </td>
                             <td width="66%" align="center">
@@ -419,49 +553,6 @@
                 </section>
 
 
-            </section>
-
-            <!-- All Publications -->
-            <section id="all-publications">
-                <h2>All Publications
-                    <span id="pubs-toggle" style="cursor: pointer; font-size: 14px; color: #0055AA; margin-left: 10px;">[Show All]</span>
-                    <span style="float:right; font-size: 14px;"><a href="https://scholar.google.com/citations?user=BbEZr2gAAAAJ&hl=en">[Google Scholar]</a></span>
-                </h2>
-                <div id="pubs-list" style="display: none;">
-                <h4>2026</h4>
-                <ul class="pub-list">
-                    <li><span class="title">QDA: Closed-Loop LLM Quantization Design with Agents</span><br>
-                        <span class="me">Xingyang Li*</span>, <span class="author">Tianlang Zhao*</span>, <span class="author">Song Han</span>, <span class="author">Ligeng Zhu</span><br>
-                        <span class="tag"><b>arXiv 2026</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2611.23388">arXiv</a></span> / <span class="tag"><a href="https://mit-han-lab.github.io/qda-blog/">Blog</a></span> / <span class="tag"><a href="https://github.com/humanfia/qda">Code</a></span> / <span class="tag"><a href="https://huggingface.co/qda-lab">Models🤗</a></span></li>
-                    <li><span class="title">VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention</span><br>
-                        <span class="me">Xingyang Li*</span>, <span class="author">Dongyun Zou*</span>, <span class="author">Shining Zhang*</span>, <span class="author">Jiacheng Chen</span>, <span class="author">Haocheng Xi</span>, <span class="author">Lvmin Zhang</span>, <span class="author">Jun-Yan Zhu</span>, <span class="author">Song Han</span>, <span class="author">Zhekai Zhang</span>, <span class="author">Yujun Lin</span>, <span class="author">Muyang Li</span><br>
-                        <span class="tag"><b>arXiv 2026</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2609.15810">arXiv</a></span> / <span class="tag"><a href="https://www.nunchux.ai/blog/attention-is-the-video-bottleneck">Blog</a></span> / Integrated into <a href="https://github.com/NVIDIA/TensorRT-LLM/pull/20068">NVIDIA TensorRT-LLM</a> and <a href="https://github.com/flashinfer-ai/flashinfer/pull/6306">FlashInfer</a></li>
-                    <li><span class="title">FourTune: Towards Fully 4-Bit Efficient Post-Training for Diffusion Models</span><br>
-                        <span class="author">Bowen Xue*</span>, <span class="author">Zihan Min*</span>, <span class="me">Xingyang Li*</span>, <span class="author">Muyang Li</span>, <span class="author">Yujun Lin</span>, <span class="author">Zhekai Zhang</span>, <span class="author">Haocheng Xi</span>, <span class="author">Lvmin Zhang</span>, <span class="author">Maneesh Agrawala</span>, <span class="author">Jun-Yan Zhu</span>, <span class="author">Song Han</span><br>
-                        <span class="tag"><b>ICML 2026</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2607.05711">arXiv</a></span> / <span class="tag"><a href="https://icml.cc/virtual/2026/poster/64004">ICML page</a></span></li>
-                    <li><span class="title">Quant VideoGen: Auto-Regressive Long Video Generation via 2-Bit KV-Cache Quantization</span><br>
-                        <span class="author">Haocheng Xi*</span>, <span class="author">Shuo Yang*</span>, <span class="author">Yilong Zhao</span>, <span class="author">Muyang Li</span>, <span class="author">Han Cai</span>, <span class="me">Xingyang Li</span>, <span class="author">Yujun Lin</span>, <span class="author">Zhuoyang Zhang</span>, <span class="author">Jintao Zhang</span>, <span class="author">Xiuyu Li</span>, <span class="author">Zhiying Xu</span>, <span class="author">Jun Wu</span>, <span class="author">Chenfeng Xu</span>, <span class="author">Ion Stoica</span>, <span class="author">Song Han</span>, <span class="author">Kurt Keutzer</span><br>
-                        <span class="tag"><b>ICML 2026</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2602.02958">arXiv</a></span> / <span class="tag"><a href="https://svg-project.github.io/qvg">Website</a></span> / <span class="tag"><a href="https://github.com/svg-project/Quant-VideoGen">Code</a></span></li>
-                    <li><span class="title">DeltaQuant: 4-bit Video Diffusion Models with Spatiotemporal Delta Smoothing</span><br>
-                        <span class="me">Xingyang Li</span>, <span class="author">Samuel Tesfai</span>, <span class="author">Zhekai Zhang</span>, <span class="author">Haocheng Xi</span>, <span class="author">Shuo Yang</span>, <span class="author">Lvmin Zhang</span>, <span class="author">Yufei Sun</span>, <span class="author">Kelly Peng</span>, <span class="author">Maneesh Agrawala</span>, <span class="author">Ion Stoica</span>, <span class="author">Kurt Keutzer</span>, <span class="author">Jun-Yan Zhu</span>, <span class="author">Song Han</span>, <span class="author">Yujun Lin</span>, <span class="author">Muyang Li</span><br>
-                        <span class="tag"><b>CVPR 2026</b></span> / <span class="tag"><a href="https://cvpr.thecvf.com/virtual/2026/poster/36475">CVPR page</a></span> / <span class="tag"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.pdf">Paper</a></span></li>
-                    <li><span class="title">Nebula: Enable City-Scale 3D Gaussian Splatting in Virtual Reality via Collaborative Rendering and Accelerated Stereo Rasterization</span><br>
-                        <span class="author">He Zhu</span>, <span class="author">Zheng Liu</span>, <span class="me">Xingyang Li</span>, <span class="author">Anbang Wu</span>, <span class="author">Jieru Zhao</span>, <span class="author">Fangxin Liu</span>, <span class="author">Yiming Gan</span>, <span class="author">Jingwen Leng</span>, <span class="author">Yu Feng</span><br>
-                        <span class="tag"><b>ASPLOS 2026 (<span style="color: red;">Oral Presentation</span>)</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2512.20495">arXiv</a></span></li>
-                </ul>
-                <h4>2025</h4>
-                <ul class="pub-list">
-                    <li><span class="title">Radial Attention: <i>O</i>(<i>n</i>log<i>n</i>) Sparse Attention with Energy Decay for Long Video Generation</span><br>
-                        <span class="me">Xingyang Li*</span>, <span class="author">Muyang Li*</span>, <span class="author">Tianle Cai</span>, <span class="author">Haocheng Xi</span>, <span class="author">Shuo Yang</span>, <span class="author">Yujun Lin</span>, <span class="author">Lvmin Zhang</span>, <span class="author">Songlin Yang</span>, <span class="author">Jinbo Hu</span>, <span class="author">Kelly Peng</span>, <span class="author">Maneesh Agrawala</span>, <span class="author">Ion Stoica</span>, <span class="author">Kurt Keutzer</span>, <span class="author">Song Han</span><br>
-                        <span class="tag"><b>NeurIPS 2025</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2506.19852">arXiv</a></span> / <span class="tag"><a href="https://github.com/mit-han-lab/radial-attention">Code</a> <span style="color: red;">(500+ stars)</span></span> / <span class="tag"><a href="https://hanlab.mit.edu/projects/radial-attention">Website</a></span> / <span class="tag"><a href="https://hanlab.mit.edu/blog/radial-attention">Blog</a></span></li>
-                    <li><span class="title">SLTarch: Towards Scalable Point-Based Neural Rendering by Taming Workload Imbalance and Memory Irregularity</span><br>
-                        <span class="me">Xingyang Li*</span>, <span class="author">Jie Jiang*</span>, <span class="author">Yu Feng</span>, <span class="author">Yiming Gan</span>, <span class="author">Jieru Zhao</span>, <span class="author">Zihan Liu</span>, <span class="author">Jingwen Leng</span>, <span class="author">Minyi Guo</span><br>
-                        <span class="tag"><b>ICCAD 2025 (<span style="color: red;">Oral Presentation</span>)</b></span> / <span class="tag"><a href="https://arxiv.org/abs/2507.21499">arXiv</a></span></li>
-                    <li><span class="title">Harnessing Conventional Video Processing Insights for Emerging 3D Video Generation Models: A Comprehensive Attention-aware Way</span><br>
-                        <span class="author">Tianlang Zhao*</span>, <span class="author">Jun Liu*</span>, <span class="me">Xingyang Li*</span>, <span class="author">Li Ding</span>, <span class="author">Jinhao Li</span>, <span class="author">Shuaiheng Li</span>, <span class="author">Jinbo Hu</span>, <span class="author">Guohao Dai</span><br>
-                        <span class="tag"><b>DAC 2025 (<span style="color: red;">Oral Presentation</span>)</b></span> / <span class="tag"><a href="https://dl.acm.org/doi/10.1109/DAC63849.2025.11132992">paper</a></span></li>
-                </ul>
-                </div>
             </section>
 
             <!-- Academic Service -->
@@ -511,11 +602,14 @@
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const t = document.getElementById('pubs-toggle');
-            const l = document.getElementById('pubs-list');
+            const h = document.getElementById('pubs-heading');
+            const extra = document.querySelectorAll('.pub-extra');
+            let open = false;
             t.addEventListener('click', function() {
-                const open = l.style.display === 'none';
-                l.style.display = open ? 'block' : 'none';
-                t.textContent = open ? '[Show Less]' : '[Show All]';
+                open = !open;
+                extra.forEach(function(e) { e.style.display = open ? 'block' : 'none'; });
+                h.textContent = open ? 'Publications' : 'Selected Publications';
+                t.textContent = open ? '[Show Selected]' : '[Show All]';
             });
         });
     </script>
